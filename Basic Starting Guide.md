@@ -69,6 +69,7 @@ Now let's say you are quickly trying to test your achievements and want them to 
 ![](Assets/deleteprogress.png)  
 You can choose to delete all of your progress or just the progress for one achievement. You can also choose to not delete them on your chosen platform, Steam or Epic, which you might not want to constantly update. If Local Only platform is used then the boolean will have no effect so no need to worry about turning it off every time.
 
+*Note: Epic Games does not allow achievement progress to be deleted, so the "Platforms Too" boolean will only affect Steam.*
 ## Saving and Loading progress
 By default, the plugin will save when the program closes, and load when it starts up. However, you might want to save and/or load these multiple times while the game is still running, and of course there's Nodes that can help you with that.
 
