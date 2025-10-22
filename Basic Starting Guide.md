@@ -37,6 +37,7 @@ At the bottom of the plugin's settings there will be a section called "Platform 
 ![](Assets/platforms.png)  
 
 So now that you have chosen a platform, if it wasn't Local Only, here are some explanations on how to set them up.  
+
 **Note: Keep in mind that if Steam or EOS have been selected, the game will connect to Steam/Epic when you press play. If that gets in your way, I recommend leaving the connection part for setting up last (or setting it up and setting it to Local Only until you create your shipping build)!**
 
 ### Steam Platform
