@@ -23,7 +23,7 @@ Platform Data:
 Current Progress (NOT LIVE)  
 - Progress : What the current progress of the achievement is at
 - Is Achievement Unlocked : Whether the achievement has been unlocked already (progress has met goal)
-- Unlocked Time : When the achievement was unlocked (if at all)
+- Unlocked Time : When the achievement was unlocked (if at all)  
 *Note: The current progress does not load in by default, you need to load it in manually by pressing a button called "Load/Update Runtime Stats", which will try to load in progress for all current achievements. This is just to show the data in case you're trying to debug it but it cannot be modified!*
 
 ## Selecting a platform
