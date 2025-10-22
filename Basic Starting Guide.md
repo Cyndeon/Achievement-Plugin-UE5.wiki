@@ -14,16 +14,19 @@ Now that we have this, let me explain what everything does:
 - Locked Texture : The texture that will be displayed in the popup when an achievement makes progress but hasn't been unlocked yet
 - Unlocked Texture : The texture that will be displayed in the popup when an achievement has been unlocked
 - Progress Goal : How much progress needs to be made before the achievement is unlocked
+
 Platform Data:  
 - Platform Upload Type (Float, Int32) : What the type of the Stat will be when uploaded. In Steam you need to select what type the stat is and this allows you to make sure the plugin also uses the correct type for your Stat
 - Steam Achievement ID : Id you used in your Steam game's achievement
 - Steam Stat ID : Id you used for your Steam Stat
 - Epic Achievement ID : Same as Steam Achievement ID but for Epic instead
 - Epic Stat ID : Same as Steam Stat ID but for Epic instead
+
 Current Progress (NOT LIVE)  
 - Progress : What the current progress of the achievement is at
 - Is Achievement Unlocked : Whether the achievement has been unlocked already (progress has met goal)
 - Unlocked Time : When the achievement was unlocked (if at all)  
+
 *Note: The current progress does not load in by default, you need to load it in manually by pressing a button called "Load/Update Runtime Stats", which will try to load in progress for all current achievements. This is just to show the data in case you're trying to debug it but it cannot be modified!*
 
 ## Selecting a platform
