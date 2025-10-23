@@ -19,3 +19,7 @@ Here's some common issues that may occur when using the plugin.
 
 **Epic achievements progress way too quickly**
 - Check your Stats in the Epic Games Dev Portal to see what the Aggregation type is. I'd recommend MAX or LATEST. Setting it to SUM will count up the values which will make it progress insanely fast because it counts up the current value + what it receives, which is not how the plugin works, the plugin will keep track of the values and then send the latest value to the platform every time
+**The engine keeps telling me it was made for x but it works just fine on the version I am using, how do I disable this popup?**
+- You can manually change the version number in the plugin's .uplugin
+- Look for the `"EngineVersion": "x",`  and replace x with your version number, for example 5.6.1  
+**Note: The plugin's creator will not be held responsible for any issues that may arise from using the plugin on a version it wasn't built for. While it likely will work fine for some earlier versions, make sure that if you build it for an earlier or later version, that you test it in a clean testing environment before adding it to your project**
