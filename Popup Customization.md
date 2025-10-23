@@ -21,7 +21,7 @@ There's a lot going on here for anyone unexperienced so let's go through it bit 
 - Background [Image] : This is just the black rectangle behind the text and image
 - AchievementImage [Image] : This is the white box to the left of the text. I change this image to use the locked/unlocked texture for the achievement when the popup is created.  
   **REQUIRED: You will need to have an image called exactly "AchievementImage", that will be used to display the texture of the locked/unlocked achievement, somewhere in your widget in order for it to work. You may skip this step but that will disable the use of locked/unlocked textures**
-- AchievementName [Text] : The text, this is changed to use the Display Name from the achievement when the popup is created
+- AchievementName [Text] : The text, this is changed to use the Display Name from the achievement when the popup is created  
   **REQUIRED: You will need to have a Text component called exactly "AchievementName", that will be used to display the Display Name of the achievement, somewhere in your widget in order for it  to work. You may skip this step but that will disable the use of Display Names for achievements**
 - AchievementProgressBar [Progress Bar] : This is a little hard to see normally, so there is an extra image below this (example is at 50% progress). This bar displays how far along the progress of an achievement is if it hasn't been unlocked yet but did make progress. This is calculated when the achievement makes progress and is set when the popup is created  
   **REQUIRED: You will need to have a Progress Bar called exactly "AchievementProgressBar", that will be used to display the progress of the achievement, somewhere in your widget in order for it  to work. You may skip this step but that will disable the use of showing progress for achievements**
@@ -47,3 +47,9 @@ Then we want to move it to the left within .5 seconds, so we move the bookmark t
 ![](Assets/popups/animprogress.png)  
 I did the same for the Render Opacity afterwards.  
 Now you can make your own animation, or perhaps multiple if you'd prefer.
+
+## Closing words
+That's all you need to know about creating your own custom popup!  
+The achievement's data is already filled in for you as long you as you have the proper components and as long as you remove the widget at the end, everything will work!  
+
+Have fun creating your own popups.
