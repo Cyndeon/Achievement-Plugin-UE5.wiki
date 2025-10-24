@@ -13,7 +13,7 @@ Here's some common issues that may occur when using the plugin.
 - If using Stats (for progress achievements), make sure to check that you are uploading the correct type to Steam. It expects either int32 or float, so your achievement needs to use the same type (found in the Platform Settings of the achievement)
 
 ### **Epic achievements not syncing:**
-- Check your Epic Games data is correct in Project Settings ([The starting guide has tips on how to fill it in](Basic%20Starting%20Guide.md))
+- Check your Epic Games data is correct in Project Settings (The starting guide has tips on how to fill it in, [[Basic Starting Guide]])
 - Check your selected Platform in the Project Settings, this must be set to EOS
 - Verify achievements are set up in Epic Games Dev portal
 
@@ -26,7 +26,7 @@ Here's some common issues that may occur when using the plugin.
 **Note: The plugin's creator will not be held responsible for any issues that may arise from using the plugin on a version it wasn't built for. While it likely will work fine for some earlier versions, make sure that if you build it for an earlier or later version, that you test it in a clean testing environment before adding it to your project**
 
 ### **I want to initialize a non-local platform myself, how?**
-- I have created a page for that as well, please look there: [Manual platform initialization](Manual%20platform%20initialization.md)
+- I have created a page for that as well, please look there: [[Manual platform initialization]]
 
 ### **When trying to download achievements, nothing happens!**
 - Make sure that your plugin's selected platform isn't set to `Local Only`
