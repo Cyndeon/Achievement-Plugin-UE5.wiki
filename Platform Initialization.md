@@ -2,7 +2,7 @@ So you want to initialize your platform manually without the plugin doing it for
 You can use this to either enable it yourself (which will only work with Steam) or to just disable the platform of choice while working on your project.
 
 ## Disable platform initialization
-First the plugin should not be allowed to initialize it on their own. In the Plugin's Platform settings, there is a boolean called "Initialize Platform":
+First the plugin should not be allowed to initialize it on their own. In the Plugin's Platform settings, there is a boolean called "Initialize Platform":  
 [[Assets/init/booleandisable.png]]  
 
 Now that that is done, the platform will not be initialized by the plugin.
