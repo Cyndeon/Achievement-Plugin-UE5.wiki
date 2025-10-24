@@ -3,13 +3,13 @@ You can use this to either enable it yourself (which will only work with Steam) 
 
 ## Disable platform initialization
 First the plugin should not be allowed to initialize it on their own. In the Plugin's Platform settings, there is a boolean called "Initialize Platform":
-![[Assets/init/booleandisable.png]]  
+[[Assets/init/booleandisable.png]]  
 
 Now that that is done, the platform will not be initialized by the plugin.
 
 ## Disabling/enabling syncing platform achievements during runtime
 It is also possible to disable (or re-enable) syncing achievements with platforms temporarily. The way you can do this is by using the following Blueprint Node "Achievement Platform Initialized":  
-![[Assets/init/initnode.png]]  
+[[Assets/init/initnode.png]]  
 This node can make the plugin believe the selected platform is "uninitialized", which will prevent achievements from being synced.  
 Setting the boolean to false will make it no longer count as "initialized" and of course this can be reversed by calling the Node again but setting the boolean to true instead.
 
