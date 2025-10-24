@@ -25,8 +25,8 @@ Here's some common issues that may occur when using the plugin.
 
 **Note: The plugin's creator will not be held responsible for any issues that may arise from using the plugin on a version it wasn't built for. While it likely will work fine for some earlier versions, make sure that if you build it for an earlier or later version, that you test it in a clean testing environment before adding it to your project**
 
-### **I want to initialize a non-local platform myself, how?**
-- I have created a page for that as well, please look there: [[Manual platform initialization]]
+### **I want to initialize a non-local platform myself or just disable initializing the platform I chose, how?**
+- I have created a page for that as well, please look there: [[Platform Initialization]]
 
 ### **When trying to download achievements, nothing happens!**
 - Make sure that your plugin's selected platform isn't set to `Local Only`
