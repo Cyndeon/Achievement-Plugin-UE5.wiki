@@ -42,6 +42,10 @@ So now that you have chosen a platform, if it wasn't Local Only, here are some e
 
 ### Steam Platform
 So you want to use Steam achievements?   
+
+You will have the Steamworks SDK first, more information on how to do that can be found here: [[Installation]]
+
+After you have done that, continue reading:  
 Well we will need the app Id in order to update the user's achievements/stats for that game specifically.  
 Your settings should look like this (with Steam App ID potentially starting at 0):
 ![](Assets/steamplatform.png)  
