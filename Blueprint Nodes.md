@@ -1,0 +1,1 @@
+This page will show the Blueprints nodes available to users. Currently it is a WIP, but later I will show all the nodes available right here! :D
