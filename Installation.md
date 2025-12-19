@@ -3,7 +3,7 @@ How to install the Achievement Plugin for Unreal Engine 5:
 # Installation
 
 ## Requirements
-- Unreal Engine 5.7 (Older or newer version are likely to work as well, though are untested as of writing)
+- Unreal Engine 5.x (there are multiple versions on FAB)
 - For Steam support: Steamworks SDK (V162 or potentially later)
 - For Epic support: Built-in EOS (no additional downloads or setups required aside from setting the data in the plugin's Developer Settings)
 
